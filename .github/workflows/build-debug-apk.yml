@@ -20,6 +20,7 @@ jobs:
       uses: actions/checkout@v7
       with:
         repository: osmandapp/OsmAnd-resources
+        ref: r5.5
         path: resources
     - name: checkout OsmAnd-core
       uses: actions/checkout@v7
